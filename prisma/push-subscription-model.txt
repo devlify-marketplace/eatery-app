@@ -1,0 +1,18 @@
+// Add this model to prisma/schema.prisma
+
+// ─── Push Subscriptions ───────────────────────────────────────────────────────
+// model PushSubscription {
+//   id        String   @id @default(cuid())
+//   userId    String
+//   endpoint  String   @unique
+//   p256dh    String
+//   auth      String
+//   createdAt DateTime @default(now())
+//
+//   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+//
+//   @@map("push_subscriptions")
+// }
+//
+// Also add to User model:
+//   pushSubscriptions PushSubscription[]
